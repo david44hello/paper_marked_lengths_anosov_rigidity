@@ -1,0 +1,24 @@
+# Burns–Katok (1985) Conjecture Holds Under Global 1/5-Pinching in Dimensions 4–7
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-31)  
+**Permanent record:** https://mathpreprints.org/KFHJW.RJZTK  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25821089  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25821088
+
+## Abstract
+
+Let M and N be smooth closed connected Riemannian manifolds of common dimension n ≥ 3 with a fundamental-group isomorphism preserving least lengths in corresponding nontrivial free homotopy classes (including iterates). If M has Anosov geodesic flow and N has no conjugate points, we prove that N also has Anosov geodesic flow, that M and N have equal volumes, and that a smooth strict contact time conjugacy of unit geodesic flows realizes the marking, without assuming Green-bundle continuity. This settles new cases of the Burns–Katok (1985) conjecture and the geodesic flow conjugacy problem. In dimension three, marked isometry follows whenever one manifold has Anosov flow and the other has nonpositive curvature, or one has both and the other has no conjugate points; a C¹ time conjugacy with one nonpositive three-manifold also induces the marking of an isometry. For the remaining results assume M has no conjugate points. In dimension four, with N nonpositive, marked isometry holds whenever each point of N admits a scale a > 0 satisfying two integral curvature bounds on unit-speed segments of length ≤ 1/a in the closed ball of radius 6/a (including [−11,−1] and examples with open flat balls). In dimensions 5,6,7, marked isometry holds when each point of N admits a scale a > 0 with a² ≤ −sec_N ≤ ba² on the closed ball of radius 6/a, for b = 8,6,5 respectively, covering one-sided global 1/5-pinching (a² ≤ −sec_N ≤ 5a² for one global a > 0) for n = 4,5,6,7. For strictly negative N (n ≥ 3), we also prove uniform small-diameter criteria, construct projection times recovering distances on both covers, and recover normalized slope spectra from long-segment volume ratios at n−1 distinct weights along any dense forward orbit with terminal vectors known. The unrestricted Burns–Katok conjecture in dimensions n ≥ 4 remains open.
+
+## Contents
+
+- `paper/marked_lengths_anosov_rigidity_v1.pdf`: the paper (v1, 113 pages).
+- `paper/marked_lengths_anosov_rigidity_v1.tex`: its LaTeX source.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
