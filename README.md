@@ -14,7 +14,7 @@ Let M and N be smooth closed connected Riemannian manifolds of common dimension 
 
 - `paper/marked_lengths_anosov_rigidity_v2.pdf`: the paper (v2, 129 pages).
 - `paper/marked_lengths_anosov_rigidity_v2.tex`: its LaTeX source.
-- `lean/`: placeholder folder (will hold the Lean proof of this paper when available).
+- `lean/`: Lean 4 formalization files (see `lean/README.md`).
 - `SHA256SUMS`: checksums of the files.
 
 Earlier versions remain available at their tags.
@@ -22,6 +22,7 @@ Earlier versions remain available at their tags.
 ## License
 
 - The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The Lean 4 files and the documentation of this repository: Copyright (C) Dave Goel 2026–now. All rights reserved.
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
